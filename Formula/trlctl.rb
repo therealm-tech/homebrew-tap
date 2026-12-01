@@ -1,28 +1,28 @@
 class Trlctl < Formula
   desc "Scaffold and validate repositories that follow the THEREALM GitOps layout"
   homepage "https://github.com/therealm-tech/trlctl"
-  version "1.2.0"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/therealm-tech/trlctl/releases/download/v1.2.0/trlctl-1.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ef971c9580fe7638b57825112952e9c2963d9dce95fa6dccc5cecb089dfbfea4"
+      url "https://github.com/therealm-tech/trlctl/releases/download/v1.3.0/trlctl-1.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "24119963b5a1ba5829d44c0435084bd5a5e586772b070746e8023eef230bdc18"
     end
     on_intel do
-      url "https://github.com/therealm-tech/trlctl/releases/download/v1.2.0/trlctl-1.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b94225be03aecdb28a8473cdc085f80c696a65dbfc060f278331e8ab34270f5b"
+      url "https://github.com/therealm-tech/trlctl/releases/download/v1.3.0/trlctl-1.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0d564f8f14e43f0cc9ae3f73b064df56f6cfca8272e76dd4fe5ff612c36c8faa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/therealm-tech/trlctl/releases/download/v1.2.0/trlctl-1.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "901b480dc736d983efad8c8c4e645fbcdba206c9ff6e325dcad1c12354232aca"
+      url "https://github.com/therealm-tech/trlctl/releases/download/v1.3.0/trlctl-1.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "90e7b296bb6c1f6430ed4a0f4f3cb1e4a09caf09be2f0176aeb5dba23f4730a6"
     end
     on_intel do
-      url "https://github.com/therealm-tech/trlctl/releases/download/v1.2.0/trlctl-1.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3423b704802317e92caeb7487949a73d05db94ae6bbb8c1a8082732f42c0abb0"
+      url "https://github.com/therealm-tech/trlctl/releases/download/v1.3.0/trlctl-1.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5eeec4caa3004ad04e302cc4cf3e92f0334edce45402f17489dfd496cff4f395"
     end
   end
 
