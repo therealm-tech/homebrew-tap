@@ -1,28 +1,28 @@
 class Fil < Formula
   desc "Groups coding-agent sessions by topic, driven by the agents over MCP"
   homepage "https://github.com/therealm-tech/fil"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/therealm-tech/fil/releases/download/v0.2.0/fil-aarch64-apple-darwin.tar.gz"
-      sha256 "bdc41c137142d2ecd98fbcd074c54667eb56c9e16b01d7f6ef188f78eaece197"
+      url "https://github.com/therealm-tech/fil/releases/download/v0.3.0/fil-aarch64-apple-darwin.tar.gz"
+      sha256 "757bc6194fadd8a305022a7dfd6316cfc3ad24cac151ae046b9646faf159976b"
     end
     on_intel do
-      url "https://github.com/therealm-tech/fil/releases/download/v0.2.0/fil-x86_64-apple-darwin.tar.gz"
-      sha256 "62080dc211a3f8df3c946b3433eeed2ac2c1fa073f58f354139e50ad7ce5dcc1"
+      url "https://github.com/therealm-tech/fil/releases/download/v0.3.0/fil-x86_64-apple-darwin.tar.gz"
+      sha256 "ff9d8d1848b5a20c7900f3ddfd503d1b0eb7b2c6878ffe2aee4d299b7179bffa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/therealm-tech/fil/releases/download/v0.2.0/fil-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "729bd88066f4b09f49e1eb63cc40d349fb5c951d3948f6976b580b1ea2fa89db"
+      url "https://github.com/therealm-tech/fil/releases/download/v0.3.0/fil-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "67cb4c86865000e3fb85cdb7b5827ee0c10aa43e14c9b93dbdbc65e4048b9f25"
     end
     on_intel do
-      url "https://github.com/therealm-tech/fil/releases/download/v0.2.0/fil-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1bda7c42faf3829a2877f7244e4156680490404dda76d2f21a87866760fb04d1"
+      url "https://github.com/therealm-tech/fil/releases/download/v0.3.0/fil-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a719c4de4ef592f75b6b9b4be370a86ed907ad427eb2ce8e1c34bd42a36adcf3"
     end
   end
 
